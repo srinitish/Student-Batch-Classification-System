@@ -51,13 +51,6 @@ The system is deployed as a **Flask web application**, where:
 
 ## 📈 Data Analysis & Visualization
 
-### 🔹 Cluster Summary (Mean Values)
-This table shows how each cluster differs in terms of performance.
-
-![Cluster Summary](Summary.png)
-
----
-
 ### 🔹 Elbow Method for Optimal K
 Used to determine the best number of clusters for K-Means.
 
@@ -71,6 +64,13 @@ This visualization shows how student data points are grouped into distinct clust
 Each color represents a different learning batch identified by the K-Means algorithm.
 
 ![PCA Cluster Visualization](cluster.png)
+
+---
+
+### 🔹 Cluster Summary (Mean Values)
+This table shows how each cluster differs in terms of performance.
+
+![Cluster Summary](Summary.png)
 
 ---
 
