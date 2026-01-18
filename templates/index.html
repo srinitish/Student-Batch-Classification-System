@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Performance Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Student Performance Prediction</h1>
+    <p class="subtitle">Predict learning category based on academic and skill indicators</p>
+
+    <form method="POST" class="form-card">
+
+        <label>Student Name</label>
+        <input type="text" name="name" required>
+
+        <label>Department</label>
+        <input type="text" name="department" required>
+
+
+        <label>Problem Solving Score (0–100)</label>
+        <input type="number" name="problem_solving_score" required>
+
+        <label>Coding Subject Average (0–100)</label>
+        <input type="number" name="coding_subject_average" required>
+
+        <label>Number of Courses Completed</label>
+        <input type="number" name="num_courses_completed" required>
+
+        <label>Number of Internships</label>
+        <input type="number" name="num_internships" required>
+
+        <label>Attendance Percentage</label>
+        <input type="number" name="attendance_percentage" required>
+
+        <label>Number of Projects</label>
+        <input type="number" name="num_projects" required>
+
+        <button type="submit">Predict Category</button>
+    </form>
+
+    {% if prediction  %}
+    <div class="result-card {{ prediction|lower|replace(' ', '-') }}">
+        <h2>Prediction Result</h2>
+        <p>{{ prediction }}</p>
+    </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
